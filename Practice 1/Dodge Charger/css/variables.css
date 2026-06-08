@@ -1,0 +1,13 @@
+:root {
+  /* color */
+  --white: #fff;
+  --black: #000;
+  --red: #d50000;
+  --red2: #B50000;
+  --ghost: #9F9F9F;
+  --neutral: #E7E7E7;
+
+  /* font family */
+  --roboto: "Roboto", sans-serif;
+  --barlow: "Barlow Condensed", sans-serif;
+}

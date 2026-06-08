@@ -1,0 +1,351 @@
+@import url(./variables.css);
+@import url(./reset.css);
+@import url(./components.css);
+
+/* =========================
+   Header Top
+========================= */
+.site-header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.header-top {
+  height: 30px;
+  background-color: var(--neutral);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+}
+
+.header-top__container {
+  width: 100%;
+  max-width: 1330px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.header-top__account {
+  font-size: 14px;
+}
+
+.header-top__link {
+  transition: color 0.3s ease;
+}
+
+.header-top__link:hover {
+  border-bottom: 1px solid var(--red);
+  color: var(--red);
+}
+
+/* =========================
+   Header Navigation
+========================= */
+.navbar {
+  height: 80px;
+  width: 100%;
+  background-color: var(--black);
+}
+
+.navbar-container {
+  max-width: 1330px;
+  height: 100%;
+  margin: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar__left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar-logo {
+  width: 130px;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar-link {
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+}
+
+.navbar-link::before {
+  content: "";
+  width: 0;
+  height: 2px;
+  background-color: var(--red);
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.6s ease;
+}
+
+.navbar-link:hover::before {
+  width: 100%;
+}
+
+.navbar-link:hover {
+  color: var(--red);
+  transition: color 0.3s ease;
+}
+
+.navbar-link i {
+  font-size: 10px;
+}
+
+.seperator {
+  width: 1px;
+  height: 20px;
+  background-color: var(--white);
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar__action {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar__action:hover,
+.navbar__action:hover i {
+  color: var(--red);
+  transition: color 0.3s ease;
+}
+.navbar__action p {
+  width: 50px;
+  font-size: 13px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.navbar__action i {
+  font-size: 14px;
+  color: var(--ghost);
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero {
+  margin-top: 110px;
+  width: 100%;
+  height: 83.6vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.8),
+    rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 0.5)
+  );
+}
+
+.hero__content {
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.hero__title {
+  font-family: var(--barlow);
+  font-size: 50px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  cursor: default;
+}
+
+.hero__action {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 20px;
+}
+
+.hero__btn:hover {
+  background-color: var(--red2);
+}
+
+/* =========================
+   Performance Section
+========================= */
+.performence {
+  padding: 40px 0;
+  height: calc(84.6vh - 30px - 80px);
+}
+
+.performence__container {
+  width: calc(100% - 50px);
+  margin: 0 auto;
+}
+
+.performance__header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.performance__eyebrow {
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+.performance__eyebrow span {
+  font-weight: bold;
+}
+.performance__eyebrow span:last-child {
+  text-decoration: underline;
+}
+
+.performance__title {
+  font-family: var(--barlow);
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.performence__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.vehicle-card {
+  cursor: pointer;
+}
+.vehicle-card .vehicle-image:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+.vehicle-card:hover .vehicle-card-title {
+  color: var(--red);
+}
+.vehicle-image {
+  width: 90%;
+  transition: 0.4s ease;
+}
+.vehicle-card-content {
+  font-family: var(--barlow);
+  text-align: center;
+}
+
+.vehicle-card-title {
+  font-weight: bold;
+  font-size: 14px;
+  top: -10px;
+  transition: 0.4s ease;
+}
+
+.car-banner {
+  width: 100%;
+  height: 82.6vh;
+  background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)),
+    url(../assets/image/doug-kelley.jpg) center/cover no-repeat;
+  position: relative;
+}
+
+.car-banner__btn {
+  position: absolute;
+  top: 50%;
+  right: 20%;
+  transform: translateY(-50%);
+}
+
+.american {
+  width: 100%;
+  height: 120vh;
+  background:
+    linear-gradient(90deg,rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 0.05) 100%),
+    url(../assets/image/jorge-simmons.jpg) center/cover no-repeat;
+  position: relative;
+}
+.american::before{
+  content: "";
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1));
+  position: absolute;
+  inset: 0;
+}
+
+.american-action{
+  position: absolute;
+  top: 24%;
+  left: 5%;
+  transform: translateY(-30%);
+}
+
+.american-action .american-title{
+  font-size: 70px;
+  font-family: var(--barlow);
+  line-height: 70px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.american-action .american-subtitle{
+  font-size: 14px;
+}
+
+.american-location{
+  position: absolute;
+  left: 5%;
+  bottom: 20%;
+}
+
+.american-location span, h2{
+  display: block;
+  text-align: center;
+}
+
+.american-location span{
+  font-size: 10px;
+}
+.american-location h2{
+  font-family: serif;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+
+.american-logo{
+  width: 140px;
+  height: 60px;
+  overflow: hidden;
+}
+.american-logo img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom;
+}

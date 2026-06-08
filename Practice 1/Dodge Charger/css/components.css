@@ -1,0 +1,13 @@
+button{
+  background-color: var(--red);
+  border: none;
+  color: var(--white);
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 28px;
+  font-family: var(--barlow);
+  cursor: pointer;
+  transition: .3s ease;
+  border-radius: 1px;
+}
